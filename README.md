@@ -1,4 +1,4 @@
-| Auto-publish deactivates after 60 days of inactivity. Last bumped: 2026-12-10 |
+| Auto-publish deactivates after 60 days of inactivity. Last bumped: 2026-12-17 |
 | ----------------------------------------------------------------------------- |
 
 # rfcs.graphql.org
